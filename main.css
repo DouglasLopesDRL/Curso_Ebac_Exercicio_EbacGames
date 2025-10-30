@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
 }
 
 .container{
@@ -18,9 +18,14 @@ header .container{
 }
 
 header{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: rgb(3, 82, 113);
     color: #fff;
     padding: 16px;
+    margin-bottom: 40px;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
 }
 
 header a{
@@ -31,23 +36,103 @@ header a{
     margin-right: 20px;
 }
 
+header h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;    
+}
+
 header a:hover{
     font-size: 20px;
     text-decoration: underline;
 }
 
-
-
-@media screen and (max-width:767px){    
-    .container{
-        max-width: 90%;
-    }
-    
+#sobre{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-bottom: 70px;
 }
 
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+#imgSobre{
+    height: 500px;
+    width: 82%;
+}
+
+.styleTitulos{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color:  rgb(3, 82, 113);
+    margin-bottom: 30px;
+    border-bottom: 2px solid rgb(3, 82, 113);
+    padding-bottom: 16px;
+}
+
+
+#produtos{
+    display: grid;
+    grid-template-columns: repeat(4, 24.25%);
+    column-gap: 1%;
+}
+
+#produtos article{
+    margin-bottom: 30px;
+}
+
+#produtos h3{
+    margin-top: 20px;
+}
+
+#produtos p{
+    margin: 15px 0;
+}
+
+img{
+    max-width: 100%;
+}
+
+.buttonProdutos{
+    width: 100%;
+    padding: 6px;
+    color: #fff;
+    background-color: rgb(3, 82, 113);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttonProdutos:hover{
+    background-color: rgb(4, 103, 142);
+    font-size: 15px;
+    text-decoration: underline;
+}
+
+
+@media screen and (min-width:374px) and (max-width: 600px){    
     .container{
         max-width: 90%;
     }
-    
+    #sobre{
+        display: block;
+    }
+
+    #imgSobre{
+        height: 500px;
+        width: 100%;
+    }
+
+    #produtos{
+        display: block;
+    }
+
+}
+
+@media screen and (min-width: 601px) and (max-width: 1026px){
+    .container{
+        max-width: 90%;
+    }
+    #produtos{
+        display: grid;
+        grid-template-columns: repeat(2, 48%);
+        column-gap: 1%;
+    }
 }
